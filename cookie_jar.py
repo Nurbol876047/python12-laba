@@ -22,6 +22,7 @@ class Jar:
         self.size -= n
 
 
-jar = Jar(12)
-jar.deposit(3)
-print(jar)
+if __name__ == "__main__":
+    jar = Jar(12)
+    jar.deposit(3)
+    print(jar)
